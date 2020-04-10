@@ -2,7 +2,7 @@
 
 - [x] Leading 0s in filename: scene_003_shot_0001_take_003_id_af294d-STREAM.mp4 (999 scenes, 9,999 shots, 999 takes)
 
-Takes should have a UUID instead of incremental ID
+- [x] Takes should have a UUID instead of incremental ID
 
 Slater should advance to next take if remotely recorded
 
