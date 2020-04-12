@@ -1,10 +1,10 @@
 # Shot Core
 
-The easiest way to prepare, shoot, and edit together footage.
+**The easiest way to prepare, shoot, and edit together footage.**
 
 ## What is it?
 
-Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need. When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you have see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
+**Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need.** When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you have see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
 
 ## Why?
 
@@ -12,13 +12,13 @@ Shot Core is a system that organizes all your shots into a schedule so you can m
 
 In old typical productions, a crew member called a "Script Supervisor" is in charge of making sure all of the shots are gathered and organized. They log every shot on a paper notebook. Additionally, there is another crew member called a "Second Assistant Camera (2nd. AC)" that writes shot information on a clapper board and claps the board in front of the camera, so metadata is permanently tied to the clip. Additionally, another person has to shuttle footage off a camera and make sure it is backed up. This is prone to a lot of human error, delays, and high cost.
 
-We want filmmakers to be able to shoot with minimal crew, not worrying about administrative and organizational tasks so they can focus on the most important things: the story and the performances.
+**We want filmmakers to be able to shoot with minimal crew, not worrying about administrative and organizational tasks so they can focus on the most important things: the story and the performances. Technology gives us this ability.**
 
 ## Who is this for?
 
-Narrative productions with small crews. This is not only for small crews because of tighter budgets, this is for small crews because smaller crews can move faster, and focus more on story. Stanley Kubrick commonly shot movies with a crew of 6 people. He was incredibly organized, but ultimately he cared most about the story. 
+**Narrative productions with small crews.** This is not only for small crews because of tighter budgets, this is for small crews because smaller crews can move faster, and focus more on story. Stanley Kubrick commonly shot movies with a crew of 6 people. He was incredibly organized, but ultimately he cared most about the story. 
 
-This is for the future filmmaker. When you see how it works, you can't deny that this is the future of filmmaking.
+**This is for the future filmmaker.** When you see how it works, you can't deny that this is the future of filmmaking.
 
 ## How does it work?
 
