@@ -16,7 +16,7 @@ In old typical productions, a crew member called a "Script Supervisor" is in cha
 
 ## Who is this for?
 
-**Narrative productions with small crews.** This is not only for small crews because of tighter budgets, this is for small crews because smaller crews can move faster, and focus more on story. Stanley Kubrick commonly shot movies with a crew of 6 people. He was incredibly organized, but ultimately he cared most about the story. 
+**Narrative productions with small crews.** This is not only for small crews because of tighter budgets. This is for small crews because smaller crews can move faster, and focus more on story. Stanley Kubrick commonly shot movies with a crew of 6 people. He was incredibly organized, but ultimately he cared most about the story. 
 
 **This is for the future filmmaker.** When you see how it works, you can't deny that this is the future of filmmaking.
 
