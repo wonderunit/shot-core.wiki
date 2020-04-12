@@ -4,7 +4,7 @@
 
 ## What is it?
 
-**Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need.** When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you have see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
+**Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need.** When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you can see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
 
 ## Why?
 
