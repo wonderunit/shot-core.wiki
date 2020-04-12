@@ -4,7 +4,7 @@
 
 ## What is it?
 
-**Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need.** [[storyboarding]] When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you can see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
+**Shot Core is a system that organizes all your shots into a schedule so you can make sure you shoot all the shots you need.** Easily go from storyboards to shooting. When you are shooting, it keeps you on schedule. As you are shooting, it automatically copies all the footage off the camera and organizes all your files and metadata. It automatically assembles your footage into a rough edit, so you can see your scenes as you shoot them. When you are editing, you have all your footage organized in one place.
 
 ## Why?
 
@@ -71,6 +71,8 @@ At the core, Shot Core is specialized software running on a miniature hardware s
 
 We are making a movie. We are shooting a complete version of the movie with almost no crew as a "beta test" - we call it "proto production". This requires us to create software and hardware tools that help us automate procedural and organizational tasks that are normally done by multiple people. We are sort of building a "one man band" system for shooting a movie.
 
-We have storyboarded the entire movie, shot for shot, using software we've created called Storyboarder. The software allows us to set up shots in 3D by placing characters, objects and cameras to easily create shots. 
+We have storyboarded the entire movie, shot for shot, using software we've created called Storyboarder. The software allows us to set up shots in 3D by placing characters, objects and cameras to easily create shots. Because there is so much metadata in the created storyboards, we can use all that metadata to quickly make shot lists and set up shots in production.
+
+We wanted to make a production tool that would take that information and help us create the future of filmmaking.
 
 
