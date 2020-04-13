@@ -10,11 +10,11 @@ Option to copy take files to NAS URL
 
 Better Error handling for copying files
 
-Make default ZCAM_URL=http://10.98.33.1
+- [x] Make default ZCAM_URL=http://10.98.33.1
 
 - [x] Do not require port in ZCAM_URL=http://10.98.33.1:80
 
-Bug with port 3000 already in use
+- [x] Bug with port 3000 already in use
 
 # UI
 
