@@ -14,6 +14,7 @@
 - [x] visual slate
 - [x] rating
 - [ ] queue and transfer files from camera *when idle*
+  - handle halt/retry
 - [ ] impromptu shots
 - [ ] "rough clip" assembly
 - [ ] adding a new scene to an existing project
@@ -28,13 +29,12 @@
 - [x] Leading 0s in filename
   - e.g.: `scene_003_shot_0001_take_003_id_af294d-STREAM.mp4` (999 scenes, 9,999 shots, 999 takes)
 - [x] Takes should have a UUID instead of incremental ID
-- [ ] Slater should advance to next take if remotely recorded
+- [x] Slater should advance to next take if remotely recorded
 - [ ] Option to copy take files to NAS URL
 - [ ] Better Error handling for copying files
 - [x] Make default ZCAM_URL=http://10.98.33.1
 - [x] Do not require port in ZCAM_URL=http://10.98.33.1:80
 - [x] Bug with port 3000 already in use
-- [ ] zcam auto-reconnect after 20s w/o messages (or after HTTP /info timeout)
 - [ ] download thumbnail ("screennail") on cut, instead of in downloader
 
 #### UI
