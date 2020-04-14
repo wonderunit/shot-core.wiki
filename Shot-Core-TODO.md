@@ -1,5 +1,3 @@
-# Shot Core TODO
-
 ## Shot Core 1: Shot Core + Web Slater Demo
 
 ### Features
