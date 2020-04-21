@@ -13,6 +13,7 @@
 - [x] record network stream to files on/off
 - [x] visual slate
 - [x] rating
+- [ ] API support for mini slater remote control
 - [ ] queue and transfer files from camera *when idle*
   - handle halt/retry
 - [ ] impromptu shots
