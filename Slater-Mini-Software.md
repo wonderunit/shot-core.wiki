@@ -1,6 +1,6 @@
 # Slater Mini Software
 
-Slater Mini is a small remote control and status display device for Shot Core. It's mounted to a camera used by a director to control the flow of a Shot Core organized production.
+[Slater Mini](https://github.com/wonderunit/storyboarder/wiki/Shot-Core-On-Camera-Remote) is a small remote control and status display device for Shot Core. It's mounted to a camera used by a director to control the flow of a Shot Core organized production.
 
 The device has single mode states that it is in. It receives events. And it sends out requests.
 
