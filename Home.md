@@ -1,1 +1,1 @@
-Welcome to the shot-core wiki!
+[What is Shot Core?](https://github.com/wonderunit/shot-core/wiki/What-is-Shot-Core%3F)
